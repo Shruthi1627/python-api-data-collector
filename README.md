@@ -1,4 +1,4 @@
-# Python API Data Collector
+.# Python API Data Collector
 
 ## Project Description
 A Python project that collects data from a REST API and stores the required information in a JSON file.
